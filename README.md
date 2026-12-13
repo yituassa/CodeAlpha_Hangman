@@ -1,8 +1,4 @@
 # CodeAlpha_Hangman
-A simple text-based Hangman game in Python, built for the CodeAlpha Python Programming Internship
-CodeAlpha Hangman Game
-
-Project Description
 
 A simple text-based Hangman Game developed using Python as part of the CodeAlpha Python Internship.
 
