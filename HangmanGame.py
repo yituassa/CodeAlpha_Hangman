@@ -1,12 +1,7 @@
-#code alpha internship task 1
-
 import random
-
-# 5 predefined words (as required by the task)
 WORDS = ["python", "keyboard", "developer", "internet", "function"]
 
-MAX_WRONG = 6  # maximum number of incorrect guesses
-
+MAX_WRONG = 6 
 
 def display_word(secret_word, guessed_letters):
     """Return the word with unguessed letters shown as underscores."""
@@ -21,7 +16,7 @@ def display_word(secret_word, guessed_letters):
 
 def play_game():
     secret_word = random.choice(WORDS)
-    guessed_letters = []   # every letter the player has tried
+    guessed_letters = []   
     wrong_guesses = 0
 
     print("\n=== Welcome to Hangman! ===")
@@ -34,7 +29,7 @@ def play_game():
 
         guess = input("Guess a letter: ").lower().strip()
 
-        # Input validation
+        
         if len(guess) != 1 or not guess.isalpha():
             print("Please enter exactly ONE letter.\n")
             continue
@@ -50,8 +45,7 @@ def play_game():
         else:
             wrong_guesses += 1
             print("Wrong guess!\n")
-
-        # Win check: no underscores left
+            
         if "_" not in display_word(secret_word, guessed_letters):
             print("Word:", secret_word)
             print("Congratulations, you won!")
