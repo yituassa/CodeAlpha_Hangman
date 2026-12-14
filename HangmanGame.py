@@ -19,7 +19,7 @@ def play_game():
     guessed_letters = []   
     wrong_guesses = 0
 
-    print("\n=== Welcome to Hangman! ===")
+    print("\n 🤝Welcome to Hangman!")
     print(f"The word has {len(secret_word)} letters. You may miss {MAX_WRONG} times.\n")
 
     while wrong_guesses < MAX_WRONG:
