@@ -14,7 +14,8 @@ Features
 - Win and lose detection.
 - Option to play again.
 
-I used
+Technology
+- Python 
 - Random Module
 - Functions
 - Lists and Strings
