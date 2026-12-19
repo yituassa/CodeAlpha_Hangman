@@ -1,4 +1,4 @@
-# CodeAlpha_Hangman
+# CodeAlpha_Hangmangame
 
 A simple text-based Hangman Game developed using Python as part of the CodeAlpha Python Internship.
 
@@ -14,9 +14,7 @@ Features
 - Win and lose detection.
 - Option to play again.
 
-Technologies Used
-
-- Python
+I used
 - Random Module
 - Functions
 - Lists and Strings
